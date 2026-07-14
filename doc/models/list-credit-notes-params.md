@@ -1,0 +1,32 @@
+
+# List Credit Notes Params
+
+## Structure
+
+`ListCreditNotesParams`
+
+## Fields
+
+| Name | Type | Tags | Description | Getter | Setter |
+|  --- | --- | --- | --- | --- | --- |
+| `limit` | `?int` | Optional | The number of items to fetch. Defaults to 20.<br><br>**Default**: `20`<br><br>**Constraints**: `>= 1`, `<= 100` | getLimit(): ?int | setLimit(?int limit): void |
+| `cursor` | `?string` | Optional | Cursor for pagination. This can be populated by the `next_cursor` value returned from the initial request. | getCursor(): ?string | setCursor(?string cursor): void |
+| `createdAtGte` | `?DateTime` | Optional | - | getCreatedAtGte(): ?\DateTime | setCreatedAtGte(?\DateTime createdAtGte): void |
+| `createdAtGt` | `?DateTime` | Optional | - | getCreatedAtGt(): ?\DateTime | setCreatedAtGt(?\DateTime createdAtGt): void |
+| `createdAtLt` | `?DateTime` | Optional | - | getCreatedAtLt(): ?\DateTime | setCreatedAtLt(?\DateTime createdAtLt): void |
+| `createdAtLte` | `?DateTime` | Optional | - | getCreatedAtLte(): ?\DateTime | setCreatedAtLte(?\DateTime createdAtLte): void |
+
+## Example
+
+```php
+use ApiReferenceLib\Models\Builders\ListCreditNotesParamsBuilder;
+
+$listCreditNotesParams = ListCreditNotesParamsBuilder::init()
+    ->limit(20)
+    ->cursor('cursor2')
+    ->createdAtGte(Liquid error: Value cannot be null. (Parameter 'key'))
+    ->createdAtGt(Liquid error: Value cannot be null. (Parameter 'key'))
+    ->createdAtLt(Liquid error: Value cannot be null. (Parameter 'key'))
+    ->build();
+```
+
